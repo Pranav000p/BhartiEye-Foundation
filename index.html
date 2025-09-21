@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bharti Eye-Foundation</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+</head>
+<body>
+
+    <!--navbar-->
+  <nav class="bg-white/80 backdrop-blur-md border-b border-gray-100 sticky top-0 z-50 shadow-sm">
+        <div class="relative w-full max-w-7xl mx-auto flex items-center justify-between py-4 px-6">
+            <!-- Logo -->
+            <a href="/" class="cursor-pointer flex-shrink-0 py-3 px-3 rounded-lg hover:bg-gray-50 transition-all duration-300 group">
+                <img 
+                    src="logo11.webp" 
+                    alt="Eye Care Logo"
+                    class="w-[120px] h-[38px] group-hover:scale-105 transition-transform duration-300 filter drop-shadow-sm"
+                    style="image-rendering: -webkit-optimize-contrast; image-rendering: crisp-edges;"
+                    width="120" 
+                    height="38"
+                />
+            </a>
+
+            <!-- Desktop Navigation -->
+            <ul class="hidden lg:flex items-center gap-1">
+                <li class="relative group">
+                    <a href="#" class="text-gray-700 hover:text-blue-600 px-4 py-3 rounded-lg transition-all duration-300 font-medium hover:bg-blue-50 flex items-center relative overflow-hidden">
+                        Home
+                        <div class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-blue-600 group-hover:w-3/4 group-hover:left-1/8 transition-all duration-300 rounded-full"></div>
+                    </a>
+                </li>
+                <li class="relative group">
+                    <a href="#" class="text-gray-700 hover:text-blue-600 px-4 py-3 rounded-lg transition-all duration-300 font-medium hover:bg-blue-50 flex items-center relative overflow-hidden">
+                        About Us
+                        <div class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-blue-600 group-hover:w-3/4 group-hover:left-1/8 transition-all duration-300 rounded-full"></div>
+                    </a>
+                </li>
+                <li class="relative group">
+                    <a href="#" class="text-gray-700 hover:text-blue-600 px-4 py-3 rounded-lg transition-all duration-300 font-medium hover:bg-blue-50 flex items-center relative overflow-hidden">
+                        Find Eye Specialist
+                        <div class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-blue-600 group-hover:w-3/4 group-hover:left-1/8 transition-all duration-300 rounded-full"></div>
+                    </a>
+                </li>
+                <li class="relative group">
+                    <a href="#" class="text-gray-700 hover:text-blue-600 px-4 py-3 rounded-lg transition-all duration-300 font-medium hover:bg-blue-50 flex items-center relative overflow-hidden">
+                        Know Your Eyes
+                        <div class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-blue-600 group-hover:w-3/4 group-hover:left-1/8 transition-all duration-300 rounded-full"></div>
+                    </a>
+                </li>
+                <li class="relative group">
+                    <a href="#" class="text-gray-700 hover:text-blue-600 px-4 py-3 rounded-lg transition-all duration-300 font-medium hover:bg-blue-50 flex items-center relative overflow-hidden">
+                        Diseases
+                        <div class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-blue-600 group-hover:w-3/4 group-hover:left-1/8 transition-all duration-300 rounded-full"></div>
+                    </a>
+                </li>
+                <li class="relative group">
+                    <a href="#" class="text-gray-700 hover:text-blue-600 px-4 py-3 rounded-lg transition-all duration-300 font-medium hover:bg-blue-50 flex items-center relative overflow-hidden">
+                        Charity
+                        <div class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-blue-600 group-hover:w-3/4 group-hover:left-1/8 transition-all duration-300 rounded-full"></div>
+                    </a>
+                </li>
+                <li class="relative group">
+                    <a href="#" class="text-gray-700 hover:text-blue-600 px-4 py-3 rounded-lg transition-all duration-300 font-medium hover:bg-blue-50 flex items-center relative overflow-hidden">
+                        Contact Us
+                        <div class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-blue-600 group-hover:w-3/4 group-hover:left-1/8 transition-all duration-300 rounded-full"></div>
+                    </a>
+                </li>
+                <li class="relative group">
+                    <a href="#" class="text-gray-700 hover:text-blue-600 px-4 py-3 rounded-lg transition-all duration-300 font-medium hover:bg-blue-50 flex items-center relative overflow-hidden">
+                        Services
+                        <div class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-blue-600 group-hover:w-3/4 group-hover:left-1/8 transition-all duration-300 rounded-full"></div>
+                    </a>
+                </li>
+            </ul>
+
+            <!-- CTA Button -->
+            <div class="hidden lg:flex">
+                <button class="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white py-3 px-6 rounded-xl font-semibold text-sm transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 flex items-center gap-2 group">
+                    <svg class="w-4 h-4 group-hover:rotate-12 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                    </svg>
+                    Book Appointment
+                </button>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button 
+                id="mobileMenuBtn" 
+                class="lg:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            >
+                <svg id="menuIcon" class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+                <svg id="closeIcon" class="w-6 h-6 text-gray-600 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div 
+            id="mobileMenu" 
+            class="lg:hidden absolute top-full left-0 right-0 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-lg transform -translate-y-full opacity-0 invisible transition-all duration-300"
+        >
+            <div class="px-6 py-4 space-y-2">
+                <a href="#" class="block py-3 px-4 text-gray-700 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-all duration-200 font-medium">Home</a>
+                <a href="#" class="block py-3 px-4 text-gray-700 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-all duration-200 font-medium">About Us</a>
+                <a href="#" class="block py-3 px-4 text-gray-700 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-all duration-200 font-medium">Find Eye Specialist</a>
+                <a href="#" class="block py-3 px-4 text-gray-700 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-all duration-200 font-medium">Know Your Eyes</a>
+                <a href="#" class="block py-3 px-4 text-gray-700 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-all duration-200 font-medium">Diseases</a>
+                <a href="#" class="block py-3 px-4 text-gray-700 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-all duration-200 font-medium">Charity</a>
+                <a href="#" class="block py-3 px-4 text-gray-700 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-all duration-200 font-medium">Contact Us</a>
+                <a href="#" class="block py-3 px-4 text-gray-700 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-all duration-200 font-medium">Services</a>
+                
+                <div class="pt-4 border-t border-gray-100 flex">
+                    <button class=" bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white py-3 px-6 rounded-xl font-semibold text-sm transition-all duration-300 shadow-lg hover:shadow-xl flex items-center justify-center gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                        </svg>
+                        Book Appointment
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <div  class="bg-black py-20 px-20 flex">
+        <div class="text-5xl ml-10xl">
+            <h1 class="text-white font-extrabold font-light text-5xl  tracking-wide uppercase">
+                WELCOME TO <br>BHARTI
+                EYE FOUNDATION
+            </h1>
+        </div>
+
+    
+            <h2 class="text-white text-3xl text-gray-600 font-light tracking-wide uppercase font-extrabold ml-1">
+                ONE OF INDIA'S LEADING OPHTHALMOLOGISTS.
+            </h2>
+        
+
+        <div  class="py-8 px-8 "  >
+            <p class="text-white">
+                Welcome to our website! We are dedicated to providing 
+                authentic reviews of various places, including restaurants, 
+                cafes, and more. Our team of experts rates each place and provides
+                a detailed description of what you can expect. Whether you're looking
+                for a new spot try or want to share your own experience, our website 
+                is the perfect place to do so.
+            </p>
+            <button class="border-2 border-white text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-white hover:text-black transform hover:scale-105 transition-all duration-300"><u><b>Read more</b></u></button>
+        </div>
+        </div>
+
+  <section class="relative h-screen w-full overflow-hidden">
+  <!-- Background Image -->
+  <img id="bgImage" 
+       src="Gemini_Generated_Image_n6m4jun6m4jun6m4.png" 
+       alt="Eye Background" 
+       class="absolute inset-0 w-full h-full object-cover transform transition-transform duration-300 ease-out" />
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/30"></div>
+
+  <!-- Text Content -->
+  <div class="relative z-10 flex flex-col justify-center h-full px-10 md:px-20">
+    <h1 class="text-5xl md:text-7xl font-bold text-white leading-tight">
+      Bharti<br>Eye-Foundation 
+    </h1>
+    <p class="mt-6 text-lg md:text-xl text-gray-200 max-w-xl">
+      Experience personalized service and advanced technology for improved vision.
+    </p>
+    <button class="mt-8 px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition">
+      Learn More
+    </button>
+  </div>
+</section>
+
+<script src="index.js">
+</script>
+
+
+ <!-- Hero Section -->
+
+<div class="min-h-screen bg-gradient-to-br from-gray-50 via-white to-gray-100">
+    <!-- Hero Section -->
+    <section class="container mx-auto px-6 py-12">
+        <div class="text-center mb-16 animate-fade-in-up">
+            <h1 class="text-5xl md:text-6xl font-bold bg-gradient-to-r from-black to-gray-700 bg-clip-text text-transparent mb-4">
+                Bharti Eye Foundation
+            </h1>
+            <p class="text-xl text-gray-600 tracking-wide uppercase font-light mb-8">
+                Excellence in Ophthalmic Care Since 1985
+            </p>
+            <div class="w-24 h-1 bg-gradient-to-r from-black to-gray-700 mx-auto rounded-full"></div>
+        </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <section class="container mx-auto px-6 mb-16">
+        <div class="bg-white/80 backdrop-blur-lg rounded-3xl shadow-2xl p-8 md:p-12">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Content Text -->
+                <div class="animate-fade-in-left">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6 relative">
+                        About Us
+                        <span class="absolute -bottom-2 left-0 w-16 h-1 bg-gradient-to-r from-black to-gray-700 rounded-full"></span>
+                    </h2>
+                    
+                    <div class="bg-gradient-to-r from-red-50 to-red-100 border-l-4 border-red-500 p-6 rounded-lg mb-6">
+                        <p class="text-xl font-semibold text-red-600">
+                            One of India's Leading Ophthalmologists
+                        </p>
+                    </div>
+
+                    <div class="space-y-6 text-gray-700 leading-relaxed">
+                        <p class="text-lg">
+                            Bharti Group of Eye Hospitals, a brainchild of Dr. Sudhank Bharti, started its journey way back in 1985. Dr. Bharti practised his specialization in Cornea, Cataract & Refractive Surgery in England with Dr. J. J. Kanski & R. Hitchings.
+                        </p>
+                        
+                        <p class="text-lg">
+                            On his return to India he founded Bharti Eye Foundation in 1985. An outstanding name in Ophthalmology across the country & abroad, Dr. Bharti had the privilege of starting for the first time in Delhi & NCR a number of high-tech centres in ophthalmic examination and surgeries.
+                        </p>
+                    </div>
+
+                    <!-- Founder Info Card -->
+                    <div class="mt-8 bg-gradient-to-r from-gray-50 to-gray-100 border border-gray-300 rounded-xl p-6">
+                        
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Dr. Sudhank Bharti</h3>
+                        <p class="text-gray-700 font-medium mb-3 italic">Founder & Chief Ophthalmologist</p>
+                        <p class="text-gray-600">
+                            International investigator and pioneer in advanced ophthalmic procedures, bringing world-class eye care to India with state-of-the-art technology adopted worldwide.
+                        </p>
+                    </div>
+                </div>
+
+            
+                <!-- Image Section -->
+                <div class="animate-fade-in-right">
+                    <div class="relative">
+                        <div class="bg-gradient-to-br from-gray-100 to-gray-200 rounded-2xl p-8 shadow-xl transform hover:scale-105 transition-transform duration-300">
+                            <div class="bg-white rounded-xl p-8 text-center shadow-inner">
+                                <img src="Director-of-Bharti-Eye-Foundation-Dr.S.Bharti.webp" alt="">
+                                <h3 class="text-2xl font-bold text-gray-800 mb-2">Dr. Sudhank Bharti</h3>
+                                <p class="text-gray-700 font-medium mb-4">Founder & Chief Ophthalmologist</p>
+                                <p class="text-gray-600 text-sm">Pioneering Excellence in Eye Care Since 1985</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="container mx-auto px-6 mb-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white/95 backdrop-blur-lg rounded-2xl p-8 text-center shadow-xl hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 border border-gray-200">
+                <div class="text-4xl font-bold text-black mb-2">38+</div>
+                <div class="text-gray-600 uppercase tracking-wide text-sm font-medium">Years of Excellence</div>
+            </div>
+            <div class="bg-white/95 backdrop-blur-lg rounded-2xl p-8 text-center shadow-xl hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 border border-gray-200">
+                <div class="text-4xl font-bold text-gray-800 mb-2">100K+</div>
+                <div class="text-gray-600 uppercase tracking-wide text-sm font-medium">Successful Surgeries</div>
+            </div>
+            <div class="bg-white/95 backdrop-blur-lg rounded-2xl p-8 text-center shadow-xl hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 border border-gray-200">
+                <div class="text-4xl font-bold text-black mb-2">50+</div>
+                <div class="text-gray-600 uppercase tracking-wide text-sm font-medium">Expert Specialists</div>
+            </div>
+            <div class="bg-white/95 backdrop-blur-lg rounded-2xl p-8 text-center shadow-xl hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 border border-gray-200">
+                <div class="text-4xl font-bold text-gray-800 mb-2">24/7</div>
+                <div class="text-gray-600 uppercase tracking-wide text-sm font-medium">Emergency Care</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section class="container mx-auto px-6 pb-16">
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Mission Card -->
+            <div class="bg-white/95 backdrop-blur-lg rounded-3xl p-8 shadow-xl hover:shadow-2xl transform hover:-translate-y-3 transition-all duration-300 border-t-4 border-black">
+                <div class="flex items-center mb-6">
+                    <div class="w-12 h-12 bg-gray-100 rounded-xl flex items-center justify-center mr-4">
+                        <svg class="w-6 h-6 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800">Our Mission</h3>
+                </div>
+                <p class="text-gray-700 leading-relaxed">
+                    To provide world-class ophthalmic care with cutting-edge technology and compassionate service, making quality eye care accessible to all. We strive to restore vision and enhance the quality of life for our patients through innovative treatments and personalized care.
+                </p>
+            </div>
+
+            <!-- Vision Card -->
+            <div class="bg-white/95 backdrop-blur-lg rounded-3xl p-8 shadow-xl hover:shadow-2xl transform hover:-translate-y-3 transition-all duration-300 border-t-4 border-gray-700">
+                <div class="flex items-center mb-6">
+                    <div class="w-12 h-12 bg-gray-100 rounded-xl flex items-center justify-center mr-4">
+                        <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800">Our Vision</h3>
+                </div>
+                <p class="text-gray-700 leading-relaxed">
+                    To be the leading eye care institution in India, recognized globally for excellence in clinical care, research, and education. We envision a world where preventable blindness is eliminated and everyone has access to superior eye care services.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="container mx-auto px-6 pb-16">
+        <div class="bg-gradient-to-r from-black to-gray-800 rounded-3xl p-12 text-center text-white shadow-2xl">
+            <h3 class="text-3xl font-bold mb-4">Ready to Experience Excellence in Eye Care?</h3>
+            <p class="text-xl mb-8 opacity-90">Join thousands of satisfied patients who have trusted us with their vision</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-white text-black px-8 py-3 rounded-xl font-semibold hover:bg-gray-100 transform hover:scale-105 transition-all duration-300 shadow-lg">
+                    Book Appointment
+                </button>
+                <button class="border-2 border-white text-white px-8 py-3 rounded-xl font-semibold hover:bg-white hover:text-black transform hover:scale-105 transition-all duration-300">
+                    Contact Us
+                </button>
+            </div>
+        </div>
+    </section>
+</div>
+
+
+<!-- Know Your Eye Section -->
+<div class="min-h-screen bg-gradient-to-br from-gray-50 via-white to-gray-100 py-16">
+    <!-- Know Your Eye Section -->
+    <section class="container mx-auto px-6">
+        <!-- Section Header -->
+        <div class="text-center mb-16 animate-fade-in-up">
+            <h2 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-black to-gray-700 bg-clip-text text-transparent mb-6">
+                Know Your Eye
+            </h2>
+            <div class="w-24 h-1 bg-gradient-to-r from-black to-gray-700 mx-auto rounded-full mb-6"></div>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                Understanding your eye anatomy and vision health is the first step towards maintaining optimal eye care. 
+                Explore the fascinating world of human vision.
+            </p>
+        </div>
+
+        <!-- Main Content Grid -->
+        <div class="grid lg:grid-cols-2 xl:grid-cols-4 gap-8 mb-16">
+            <!-- Eye Anatomy Card -->
+            <div class="group bg-white/90 backdrop-blur-lg rounded-2xl shadow-xl hover:shadow-2xl transform hover:-translate-y-3 transition-all duration-500 border border-gray-200 overflow-hidden animate-fade-in-up">
+                <div class="relative p-8 h-80">
+                    <div class="absolute top-4 right-4 w-3 h-3 bg-green-500 rounded-full animate-pulse-slow"></div>
+                    <div class="flex flex-col items-center justify-center h-full">
+                        <!-- Eye Illustration -->
+                        <div class="w-32 h-32 bg-gradient-to-br from-blue-100 to-blue-200 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                            <svg class="w-20 h-20 text-blue-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Eye Anatomy</h3>
+                        <p class="text-gray-600 text-center text-sm">Learn about cornea, retina, iris, lens and other essential parts</p>
+                    </div>
+                </div>
+                <div class="p-4 bg-gradient-to-r from-blue-50 to-blue-100 border-t border-blue-200">
+                    <button class="w-full text-blue-700 font-semibold text-sm hover:text-blue-800 transition-colors duration-300">
+                        Explore Anatomy →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Eye Cross Section Card -->
+            <div class="group bg-white/90 backdrop-blur-lg rounded-2xl shadow-xl hover:shadow-2xl transform hover:-translate-y-3 transition-all duration-500 border border-gray-200 overflow-hidden animate-fade-in-up" style="animation-delay: 0.1s">
+                <div class="relative p-8 h-80">
+                    <div class="absolute top-4 right-4 w-3 h-3 bg-orange-500 rounded-full animate-pulse-slow"></div>
+                    <div class="flex flex-col items-center justify-center h-full">
+                        <!-- Cross Section Icon -->
+                        <div class="w-32 h-32 bg-gradient-to-br from-orange-100 to-orange-200 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                            <svg class="w-20 h-20 text-orange-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Cross Section</h3>
+                        <p class="text-gray-600 text-center text-sm">Detailed view of internal eye structures and functions</p>
+                    </div>
+                </div>
+                <div class="p-4 bg-gradient-to-r from-orange-50 to-orange-100 border-t border-orange-200">
+                    <button class="w-full text-orange-700 font-semibold text-sm hover:text-orange-800 transition-colors duration-300">
+                        View Details →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Retinal Imaging Card -->
+            <div class="group bg-white/90 backdrop-blur-lg rounded-2xl shadow-xl hover:shadow-2xl transform hover:-translate-y-3 transition-all duration-500 border border-gray-200 overflow-hidden animate-fade-in-up" style="animation-delay: 0.2s">
+                <div class="relative p-8 h-80">
+                    <div class="absolute top-4 right-4 w-3 h-3 bg-red-500 rounded-full animate-pulse-slow"></div>
+                    <div class="flex flex-col items-center justify-center h-full">
+                        <!-- Retinal Scan Icon -->
+                        <div class="w-32 h-32 bg-gradient-to-br from-red-100 to-red-200 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                            <svg class="w-20 h-20 text-red-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Retinal Imaging</h3>
+                        <p class="text-gray-600 text-center text-sm">Advanced imaging techniques for retinal examination</p>
+                    </div>
+                </div>
+                <div class="p-4 bg-gradient-to-r from-red-50 to-red-100 border-t border-red-200">
+                    <button class="w-full text-red-700 font-semibold text-sm hover:text-red-800 transition-colors duration-300">
+                        Learn More →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Vision Testing Card -->
+            <div class="group bg-white/90 backdrop-blur-lg rounded-2xl shadow-xl hover:shadow-2xl transform hover:-translate-y-3 transition-all duration-500 border border-gray-200 overflow-hidden animate-fade-in-up" style="animation-delay: 0.3s">
+                <div class="relative p-8 h-80">
+                    <div class="absolute top-4 right-4 w-3 h-3 bg-purple-500 rounded-full animate-pulse-slow"></div>
+                    <div class="flex flex-col items-center justify-center h-full">
+                        <!-- Vision Test Icon -->
+                        <div class="w-32 h-32 bg-gradient-to-br from-purple-100 to-purple-200 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                            <svg class="w-20 h-20 text-purple-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Vision Testing</h3>
+                        <p class="text-gray-600 text-center text-sm">Comprehensive eye exams and vision assessment tools</p>
+                    </div>
+                </div>
+                <div class="p-4 bg-gradient-to-r from-purple-50 to-purple-100 border-t border-purple-200">
+                    <button class="w-full text-purple-700 font-semibold text-sm hover:text-purple-800 transition-colors duration-300">
+                        Take Test →
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Section with Mission and Vision -->
+        <div class="grid md:grid-cols-2 gap-8 mb-12">
+            <!-- Mission Card -->
+            <div class="group bg-white/90 backdrop-blur-lg rounded-2xl shadow-xl hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-500 border border-gray-200 overflow-hidden animate-fade-in-left">
+                <div class="p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-green-100 to-green-200 rounded-xl flex items-center justify-center mr-6 group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-8 h-8 text-green-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-2">Our Mission</h3>
+                            <div class="w-12 h-1 bg-green-500 rounded-full"></div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        To educate patients about eye health, provide comprehensive vision care, and utilize advanced diagnostic technologies to ensure optimal eye health for everyone in our community.
+                    </p>
+                    <div class="flex items-center text-green-600 font-semibold text-sm hover:text-green-700 transition-colors duration-300 cursor-pointer">
+                        <span>Learn More</span>
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vision Card -->
+            <div class="group bg-white/90 backdrop-blur-lg rounded-2xl shadow-xl hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-500 border border-gray-200 overflow-hidden animate-fade-in-right">
+                <div class="p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-blue-100 to-blue-200 rounded-xl flex items-center justify-center mr-6 group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-8 h-8 text-blue-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-2">Our Vision</h3>
+                            <div class="w-12 h-1 bg-blue-500 rounded-full"></div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        To create a world where everyone has access to quality eye care education and advanced vision technologies, preventing blindness and promoting healthy vision for all ages.
+                    </p>
+                    <div class="flex items-center text-blue-600 font-semibold text-sm hover:text-blue-700 transition-colors duration-300 cursor-pointer">
+                        <span>Discover More</span>
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="bg-gradient-to-r from-black to-gray-800 rounded-2xl p-8 md:p-12 text-center text-white shadow-2xl animate-fade-in-up">
+            <div class="max-w-4xl mx-auto">
+                <h3 class="text-3xl md:text-4xl font-bold mb-4">Ready to Learn More About Your Eyes?</h3>
+                <p class="text-xl mb-8 opacity-90">
+                    Take the first step towards better eye health with our comprehensive educational resources and expert guidance.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-white text-black px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-100 transform hover:scale-105 transition-all duration-300 shadow-lg">
+                        Schedule Consultation
+                    </button>
+                    <button class="border-2 border-white text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-white hover:text-black transform hover:scale-105 transition-all duration-300">
+                        Download Guide
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Services Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 bg-gradient-radial from-blue-100/30 via-transparent to-transparent"></div>
+        <div class="absolute top-20 right-20 w-72 h-72 bg-blue-200/20 rounded-full blur-3xl animate-pulse-slow"></div>
+        <div class="absolute bottom-20 left-20 w-96 h-96 bg-indigo-200/20 rounded-full blur-3xl animate-pulse-slow delay-75"></div>
+        
+        <div class="max-w-7xl mx-auto relative z-10">
+            <!-- Header -->
+            <div class="text-center mb-16 animate-fade-in-up">
+                <span class="inline-block px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold mb-4">
+                    Professional Eye Care
+                </span>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                    Our <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">Specialized Services</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                    Comprehensive eye care solutions using cutting-edge technology and expert medical care to preserve and enhance your vision
+                </p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+                <!-- Service 1: Retinal Surgery -->
+                <div class="group relative bg-white/70 backdrop-blur-sm rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 animate-fade-in-up">
+                    <div class="absolute inset-0 bg-gradient-to-br from-red-500/10 to-orange-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10 p-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-red-500 to-orange-500 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Retinal Surgery</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Advanced surgical procedures for retinal detachment, macular holes, and diabetic retinopathy using state-of-the-art microsurgical techniques.</p>
+                        <div class="mt-4 flex items-center text-red-500 group-hover:text-red-600 transition-colors duration-300">
+                            <span class="text-sm font-semibold">Learn More</span>
+                            <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2: Cataract Surgery -->
+                <div class="group relative bg-white/70 backdrop-blur-sm rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 animate-fade-in-up delay-100">
+                    <div class="absolute inset-0 bg-gradient-to-br from-blue-500/10 to-cyan-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10 p-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Cataract Surgery</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Premium lens implants and advanced phacoemulsification techniques for crystal-clear vision restoration with minimal recovery time.</p>
+                        <div class="mt-4 flex items-center text-blue-500 group-hover:text-blue-600 transition-colors duration-300">
+                            <span class="text-sm font-semibold">Learn More</span>
+                            <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3: LASIK Surgery -->
+                <div class="group relative bg-white/70 backdrop-blur-sm rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 animate-fade-in-up delay-200">
+                    <div class="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-pink-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10 p-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">LASIK Surgery</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Precision laser vision correction to eliminate dependency on glasses and contact lenses with quick, painless procedures.</p>
+                        <div class="mt-4 flex items-center text-purple-500 group-hover:text-purple-600 transition-colors duration-300">
+                            <span class="text-sm font-semibold">Learn More</span>
+                            <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4: Glaucoma Treatment -->
+                <div class="group relative bg-white/70 backdrop-blur-sm rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 animate-fade-in-up delay-300">
+                    <div class="absolute inset-0 bg-gradient-to-br from-green-500/10 to-emerald-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10 p-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-500 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Glaucoma Treatment</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Comprehensive glaucoma management with early detection, medication therapy, and surgical interventions to preserve vision.</p>
+                        <div class="mt-4 flex items-center text-green-500 group-hover:text-green-600 transition-colors duration-300">
+                            <span class="text-sm font-semibold">Learn More</span>
+                            <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Secondary Services -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 5: Eye Exams -->
+                <div class="group relative bg-gradient-to-br from-white to-blue-50/50 backdrop-blur-sm rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 animate-fade-in-left">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-gradient-to-br from-indigo-500 to-blue-600 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                            </svg>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Comprehensive Eye Exams</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">Thorough eye health assessments using advanced diagnostic equipment</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 6: Pediatric Care -->
+                <div class="group relative bg-gradient-to-br from-white to-pink-50/50 backdrop-blur-sm rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 animate-fade-in-up delay-100">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-gradient-to-br from-pink-500 to-rose-600 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                            </svg>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Pediatric Eye Care</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">Specialized eye care for children with gentle, child-friendly approach</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 7: Emergency Care -->
+                <div class="group relative bg-gradient-to-br from-white to-red-50/50 backdrop-blur-sm rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 animate-fade-in-right">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-gradient-to-br from-red-500 to-orange-600 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                            </svg>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Emergency Eye Care</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">24/7 urgent eye care for injuries, infections, and vision emergencies</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Call to Action -->
+            <div class="mt-16 text-center animate-fade-in-up">
+                <div class="bg-gradient-to-r from-blue-600 to-indigo-600 rounded-3xl p-8 md:p-12 shadow-2xl">
+                    <h3 class="text-2xl md:text-3xl font-bold text-white mb-4">
+                        Ready to Experience Excellence in Eye Care?
+                    </h3>
+                    <p class="text-blue-100 text-lg mb-8 max-w-2xl mx-auto">
+                        Our team of expert ophthalmologists is here to provide you with personalized, cutting-edge eye care solutions.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <button class="bg-white text-blue-600 px-8 py-4 rounded-2xl font-bold hover:bg-gray-50 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                            Schedule Consultation
+                        </button>
+                        <button class="border-2 border-white text-white px-8 py-4 rounded-2xl font-bold hover:bg-white hover:text-blue-600 transition-all duration-300">
+                        Call(+91 9211722214)
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+<div class="relative w-full h-screen overflow-hidden bg-gradient-to-br from-white to-indigo-100">
+        <!-- Header -->
+        <div class="relative z-20 text-center pt-12 mb-8 animate-fade-in-up">
+            <h2 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-black to-gray-700 bg-clip-text text-transparent mb-6">
+                Our Doctor and Specialist
+            </h2>
+        </div>
+
+        <!-- Main Slider Container -->
+        <div class="relative w-full h-5/6">
+            <div id="slider" class="flex w-full h-full transition-transform duration-700 ease-in-out">
+
+            <div class="relative w-full h-full flex-shrink-0 bg-gradient-to-br from-white to-gray-800">
+                    <div class="absolute inset-0 bg-black/20"></div>
+                    <div class="relative z-10 flex flex-col lg:flex-row items-center justify-center h-full px-8 lg:px-16 gap-8">
+                        <!-- Doctor Image -->
+                        <div class="relative group">
+                            <div class="w-64 h-80 lg:w-72 lg:h-96 rounded-3xl overflow-hidden shadow-2xl transform group-hover:scale-105 transition-all duration-500">
+                                <img 
+                                    src="Bhartieyefoundation-Dr.Sudhir-Bhatia.webp" 
+                                    class="w-full h-full object-cover object-top"
+                                    alt="Dr.Sudhir-Bhatia"
+                                />
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            </div>
+                            <!-- Decorative Border -->
+                            <div class="absolute -inset-2 bg-gradient-to-r from-white/30 to-white/10 rounded-3xl -z-10 blur-sm"></div>
+                        </div>
+                        
+                        <!-- Doctor Info -->
+                        <div class="text-center lg:text-left text-white max-w-lg">
+                            <h3 class="text-4xl lg:text-5xl font-bold mb-4 text-shadow-lg">
+                            Dr.Sudhir-Bhatia
+                            </h3>
+                            <div class="mb-6">
+                                <span class="inline-block bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold mb-2">
+                                    Medical Director & Consultant
+                                </span>
+                                <p class="text-lg lg:text-xl text-blue-100 leading-relaxed">
+                                    Specialized  Cornea Cataract & Refractive Surgery  care.
+                                </p>
+                            </div>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                                <button class="px-8 py-3 bg-white text-blue-600 hover:bg-blue-50 font-bold rounded-2xl shadow-lg transform hover:scale-105 transition-all duration-300">
+                                    Book Appointment
+                                </button>
+                                <button class="px-8 py-3 border-2 border-white text-white hover:bg-white hover:text-blue-600 font-bold rounded-2xl transition-all duration-300">
+                                    View Profile
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="relative w-full h-full flex-shrink-0 bg-gradient-to-br from-white to-gray-800">
+                    <div class="absolute inset-0 bg-black/20"></div>
+                    <div class="relative z-10 flex flex-col lg:flex-row items-center justify-center h-full px-8 lg:px-16 gap-8">
+                        <!-- Doctor Image -->
+                        <div class="relative group">
+                            <div class="w-64 h-80 lg:w-72 lg:h-96 rounded-3xl overflow-hidden shadow-2xl transform group-hover:scale-105 transition-all duration-500">
+                                <img 
+                                    src="Bhartieyefoundation-Dr.Sourabh-Sharma.webp" 
+                                    class="w-full h-full object-cover object-top"
+                                    alt="Dr. Archana Mahajan"
+                                />
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            </div>
+                            <!-- Decorative Border -->
+                            <div class="absolute -inset-2 bg-gradient-to-r from-white/30 to-white/10 rounded-3xl -z-10 blur-sm"></div>
+                        </div>
+                        
+                        <!-- Doctor Info -->
+                        <div class="text-center lg:text-left text-white max-w-lg">
+                            <h3 class="text-4xl lg:text-5xl font-bold mb-4 text-shadow-lg">
+                                Dr.Sourabh-Sharma
+                            </h3>
+                            <div class="mb-6">
+                                <span class="inline-block bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold mb-2">
+                                    MBBS,MD(ohth-AIIMS),DNB,FICO,FICS ,Consultant
+                                </span>
+                                <p class="text-lg lg:text-xl text-blue-100 leading-relaxed">
+                                Leading expert in glaucoma treatment and management, dedicated to preserving patients' vision through innovative care.
+                                </p>
+                            </div>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                                <button class="px-8 py-3 bg-white text-blue-600 hover:bg-blue-50 font-bold rounded-2xl shadow-lg transform hover:scale-105 transition-all duration-300">
+                                    Book Appointment
+                                </button>
+                                <button class="px-8 py-3 border-2 border-white text-white hover:bg-white hover:text-blue-600 font-bold rounded-2xl transition-all duration-300">
+                                    View Profile
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 1 - Dr. Archana Mahajan -->
+                <div class="relative w-full h-full flex-shrink-0 bg-gradient-to-br from-white to-gray-800">
+                    <div class="absolute inset-0 bg-black/20"></div>
+                    <div class="relative z-10 flex flex-col lg:flex-row items-center justify-center h-full px-8 lg:px-16 gap-8">
+                        <!-- Doctor Image -->  
+                        <div class="relative group">
+                            <div class="w-64 h-80 lg:w-72 lg:h-96 rounded-3xl overflow-hidden shadow-2xl transform group-hover:scale-105 transition-all duration-500">
+                                <img 
+                                    src="Bhartieyefoundation-Dr.Saurabh-Varshney.webp" 
+                                    class="w-full h-full object-cover object-top"
+                                    alt="Dr. Archana Mahajan"
+                                />
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            </div>
+                            <!-- Decorative Border -->
+                            <div class="absolute -inset-2 bg-gradient-to-r from-white/30 to-white/10 rounded-3xl -z-10 blur-sm"></div>
+                        </div>
+                        
+                        <!-- Doctor Info -->
+                        <div class="text-center lg:text-left text-white max-w-lg">
+                            <h3 class="text-4xl lg:text-5xl font-bold mb-4 text-shadow-lg">
+                                Dr.Saurabh-Varshney
+                            </h3>
+                            <div class="mb-6">
+                                <span class="inline-block bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold mb-2">
+                                Senior consultant & General Ophthalmologist
+                                </span>
+                                <p class="text-lg lg:text-xl text-blue-100 leading-relaxed">
+                                He has a number of papers to his credit. He is a senior consultant in General Ophthalmology.
+                                </p>
+                            </div>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                                <button class="px-8 py-3 bg-white text-blue-600 hover:bg-blue-50 font-bold rounded-2xl shadow-lg transform hover:scale-105 transition-all duration-300">
+                                    Book Appointment
+                                </button>
+                                <button class="px-8 py-3 border-2 border-white text-white hover:bg-white hover:text-blue-600 font-bold rounded-2xl transition-all duration-300">
+                                    View Profile
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+              
+
+
+                <!-- Slide 2 - Dr. Bhuvan Chanana -->
+                <div class="relative w-full h-full flex-shrink-0 bg-gradient-to-br from-white to-gray-800">
+                    <div class="absolute inset-0 bg-black/20"></div>
+                    <div class="relative z-10 flex flex-col lg:flex-row items-center justify-center h-full px-8 lg:px-16 gap-8">
+                        <div class="relative group">
+                            <div class="w-64 h-80 lg:w-72 lg:h-96 rounded-3xl overflow-hidden shadow-2xl transform group-hover:scale-105 transition-all duration-500">
+                                <img 
+                                    src="Bhartieyefoundation-Dr.Neha-Bharti.webp" 
+                                    class="w-full h-full object-cover object-top"
+                                    alt="Dr. Bhuvan Chanana"
+                                />
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            </div>
+                            <div class="absolute -inset-2 bg-gradient-to-r from-white/30 to-white/10 rounded-3xl -z-10 blur-sm"></div>
+                        </div>
+                        
+                        <div class="text-center lg:text-left text-white max-w-lg">
+                            <h3 class="text-4xl lg:text-5xl font-bold mb-4 text-shadow-lg">
+                            Dr.Neha-Bharti
+                            </h3>
+                            <div class="mb-6">
+                                <span class="inline-block bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold mb-2">
+                                    MBBS,DNB,FVR,FICO,FAICO Consultant
+                                </span>
+                                <p class="text-lg lg:text-xl text-purple-100 leading-relaxed">
+                                    She has specialized in diabetic retinopathy, vascular occlusions and retinal detachment surgery, ROP
+                                </p>
+                            </div>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                                <button class="px-8 py-3 bg-white text-purple-600 hover:bg-purple-50 font-bold rounded-2xl shadow-lg transform hover:scale-105 transition-all duration-300">
+                                    Book Appointment
+                                </button>
+                                <button class="px-8 py-3 border-2 border-white text-white hover:bg-white hover:text-purple-600 font-bold rounded-2xl transition-all duration-300">
+                                    View Profile
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 - Dr. Dharitri Samantaray -->
+                <div class="relative w-full h-full flex-shrink-0 bg-gradient-to-br from-white to-gray-800">
+                    <div class="absolute inset-0 bg-black/20"></div>
+                    <div class="relative z-10 flex flex-col lg:flex-row items-center justify-center h-full px-8 lg:px-16 gap-8">
+                        <div class="relative group">
+                            <div class="w-64 h-80 lg:w-72 lg:h-96 rounded-3xl overflow-hidden shadow-2xl transform group-hover:scale-105 transition-all duration-500">
+                                <img 
+                                    src="Bhartieyefoundation-Dr.Dharitri-Samantaray.webp" 
+                                    class="w-full h-full object-cover object-top"
+                                    alt="Dr. Dharitri Samantaray"
+                                />
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            </div>
+                            <div class="absolute -inset-2 bg-gradient-to-r from-white/30 to-white/10 rounded-3xl -z-10 blur-sm"></div>
+                        </div>
+                        
+                        <div class="text-center lg:text-left text-white max-w-lg">
+                            <h3 class="text-4xl lg:text-5xl font-bold mb-4 text-shadow-lg">
+                            Dr.Dharitri-Samantaray
+                            </h3>
+                            <div class="mb-6">
+                                <span class="inline-block bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold mb-2">
+                                    MBBS,MS(ophth)
+                                </span>
+                                <p class="text-lg lg:text-xl text-green-100 leading-relaxed">
+                                    With a rich experience in Cornea, Cataract and Refractive surgeries ,
+                                    she has been associated with Bharti Eye Group for the past 17+ years. Doing all eye surgeries, diagnostic investigations, Lasers & refractive surgeries.
+                                </p>
+                            </div>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                                <button class="px-8 py-3 bg-white text-green-600 hover:bg-green-50 font-bold rounded-2xl shadow-lg transform hover:scale-105 transition-all duration-300">
+                                    Book Appointment
+                                </button>
+                                <button class="px-8 py-3 border-2 border-white text-white hover:bg-white hover:text-green-600 font-bold rounded-2xl transition-all duration-300">
+                                    View Profile
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4 - Dr. Neha Bharti -->
+                <div class="relative w-full h-full flex-shrink-0 bg-gradient-to-br from-white to-gray-800">
+                    <div class="absolute inset-0 bg-black/20"></div>
+                    <div class="relative z-10 flex flex-col lg:flex-row items-center justify-center h-full px-8 lg:px-16 gap-8">
+                        <div class="relative group">
+                            <div class="w-64 h-80 lg:w-72 lg:h-96 rounded-3xl overflow-hidden shadow-2xl transform group-hover:scale-105 transition-all duration-500">
+                                <img 
+                                    src="Bhartieyefoundation-Dr.Bhuvan-Chanana.webp" 
+                                    class="w-full h-full object-cover object-top"
+                                    alt="Dr. Neha Bharti"
+                                />
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            </div>
+                            <div class="absolute -inset-2 bg-gradient-to-r from-white/30 to-white/10 rounded-3xl -z-10 blur-sm"></div>
+                        </div>
+                        
+                        <div class="text-center lg:text-left text-white max-w-lg">
+                            <h3 class="text-4xl lg:text-5xl font-bold mb-4 text-shadow-lg">
+                                Dr.Bhuvan-Chanana
+                            </h3>
+                            <div class="mb-6">
+                                <span class="inline-block bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold mb-2">
+                                    MBBS,MD(ophth-AIIMS) Senior Consultant
+Vitreo-retina, ROP and UVEA
+                                </span>
+                                <p class="text-lg lg:text-xl text-orange-100 leading-relaxed">
+                                He has been awarded Scroll of Honour from UCMS and DMAfor outstanding Meritorious Services of Highest Standard for the cause of medical profession and incomparable contribution to humanity. Has presented a number of papers on international and national forums.
+                                </p>
+                            </div>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                                <button class="px-8 py-3 bg-white text-orange-600 hover:bg-orange-50 font-bold rounded-2xl shadow-lg transform hover:scale-105 transition-all duration-300">
+                                    Book Appointment
+                                </button>
+                                <button class="px-8 py-3 border-2 border-white text-white hover:bg-white hover:text-orange-600 font-bold rounded-2xl transition-all duration-300">
+                                    View Profile
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="relative w-full h-full flex-shrink-0 bg-gradient-to-br from-white to-gray-800">
+                    <div class="absolute inset-0 bg-black/20"></div>
+                    <div class="relative z-10 flex flex-col lg:flex-row items-center justify-center h-full px-8 lg:px-16 gap-8">
+                        <!-- Doctor Image -->
+                        <div class="relative group">
+                            <div class="w-64 h-80 lg:w-72 lg:h-96 rounded-3xl overflow-hidden shadow-2xl transform group-hover:scale-105 transition-all duration-500">
+                                <img 
+                                    src="Bhartieyefoundation-Dr.Archana-Mahajan.webp" 
+                                    class="w-full h-full object-cover object-top"
+                                    alt="Dr. Archana Mahajan"
+                                />
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            </div>
+                            <!-- Decorative Border -->
+                            <div class="absolute -inset-2 bg-gradient-to-r from-white/30 to-white/10 rounded-3xl -z-10 blur-sm"></div>
+                        </div>
+                        
+                        <!-- Doctor Info -->
+                        <div class="text-center lg:text-left text-white max-w-lg">
+                            <h3 class="text-4xl lg:text-5xl font-bold mb-4 text-shadow-lg">
+                                Dr. Archana Mahajan
+                            </h3>
+                            <div class="mb-6">
+                                <span class="inline-block bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold mb-2">
+                                    Chief Eye Surgeon
+                                </span>
+                                <p class="text-lg lg:text-xl text-blue-100 leading-relaxed">
+                                    Specialized in retinal surgery and macular degeneration treatment with over 15 years of experience in advanced eye care.
+                                </p>
+                            </div>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                                <button class="px-8 py-3 bg-white text-blue-600 hover:bg-blue-50 font-bold rounded-2xl shadow-lg transform hover:scale-105 transition-all duration-300">
+                                    Book Appointment
+                                </button>
+                                <button class="px-8 py-3 border-2 border-white text-white hover:bg-white hover:text-blue-600 font-bold rounded-2xl transition-all duration-300">
+                                    View Profile
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Arrows -->
+            <button id="prevBtn" class="absolute left-4 top-1/2 transform -translate-y-1/2 z-20 bg-white/20 backdrop-blur-sm hover:bg-white/30 text-white p-3 rounded-full shadow-lg transition-all duration-300 group">
+                <svg class="w-6 h-6 group-hover:scale-110 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                </svg>
+            </button>
+
+            <button id="nextBtn" class="absolute right-4 top-1/2 transform -translate-y-1/2 z-20 bg-white/20 backdrop-blur-sm hover:bg-white/30 text-white p-3 rounded-full shadow-lg transition-all duration-300 group">
+                <svg class="w-6 h-6 group-hover:scale-110 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                </svg>
+            </button>
+
+            <!-- Dots Indicator -->
+            <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 flex space-x-3">
+                <button class="dot w-3 h-3 rounded-full bg-white/50 hover:bg-white/80 transition-all duration-300 active" data-slide="0"></button>
+                <button class="dot w-3 h-3 rounded-full bg-white/50 hover:bg-white/80 transition-all duration-300" data-slide="1"></button>
+                <button class="dot w-3 h-3 rounded-full bg-white/50 hover:bg-white/80 transition-all duration-300" data-slide="2"></button>
+                <button class="dot w-3 h-3 rounded-full bg-white/50 hover:bg-white/80 transition-all duration-300" data-slide="3"></button>
+            </div>
+        </div>
+    </div>
+
+    
+
+<div class="bg-white text-gray-800">
+
+  <section class="max-w-6xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-2 gap-10 items-start">
+      
+      <!-- Left Side: Text -->
+      <div>
+        <h2 class="text-4xl font-bold mb-4">Get in Touch</h2>
+        <p class="text-lg leading-relaxed text-gray-600">
+          We’re here to answer your questions and help you take the next step toward clearer vision. 
+          Whether you’re curious about LASIK or need expert advice on eyewear, our team is ready to assist.
+        </p>
+      </div>
+
+      <!-- Right Side: Form -->
+      <form class="space-y-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-sm font-medium mb-1">First Name <span class="text-red-500">*</span></label>
+            <input type="text" class="w-full border-b border-gray-400 focus:border-blue-600 outline-none py-2">
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-1">Last Name <span class="text-red-500">*</span></label>
+            <input type="text" class="w-full border-b border-gray-400 focus:border-blue-600 outline-none py-2">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-sm font-medium mb-1">Email <span class="text-red-500">*</span></label>
+            <input type="email" class="w-full border-b border-gray-400 focus:border-blue-600 outline-none py-2">
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-1">Phone</label>
+            <input type="tel" class="w-full border-b border-gray-400 focus:border-blue-600 outline-none py-2">
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium mb-1">Message</label>
+          <textarea rows="3" class="w-full border-b border-gray-400 focus:border-blue-600 outline-none py-2"></textarea>
+        </div>
+
+        <button type="submit" class="bg-[#1c3144] text-white px-6 py-3 rounded-full hover:bg-blue-900 transition">
+          Submit
+        </button>
+      </form>
+
+    </div>
+  </section>
+
+</div>
+
+
+
+
+
+<footer class="bg-gray-900 text-gray-300 pt-12 pb-6">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+
+      <!-- Column 1: About & Search -->
+      <div>
+        <h3 class="text-white text-lg font-semibold mb-4">Search</h3>
+        <div class="flex items-center bg-gray-800 rounded-lg overflow-hidden">
+          <input type="text" placeholder="Search..." class="w-full px-3 py-2 bg-transparent text-gray-300 focus:outline-none">
+          <button class="px-3 py-2 bg-blue-600 hover:bg-blue-700 transition">
+            🔍
+          </button>
+        </div>
+        <p class="mt-6 text-sm text-gray-400">
+          Bharti Eye Foundation provides advanced technology and personalized service for better vision.
+        </p>
+      </div>
+
+      <!-- Column 2: Contact Info -->
+      <div>
+        <h3 class="text-white text-lg font-semibold mb-4">Contact Us</h3>
+        <ul class="space-y-3 text-sm">
+          <li class="flex items-start space-x-3">
+            <span class="text-blue-500">📍</span>
+            <span>1/3 East Patel Nagar, New Delhi - 110008</span>
+          </li>
+          <li class="flex items-start space-x-3">
+            <span class="text-blue-500">📧</span>
+            <a href="mailto:eyefoundation.bharti@gmail.com" class="hover:underline">eyefoundation.bharti@gmail.com</a>
+          </li>
+          <li class="flex items-start space-x-3">
+            <span class="text-blue-500">📞</span>
+            <span>011-35577127 / 011-43584748</span>
+          </li>
+          <li class="flex items-start space-x-3">
+            <span class="text-green-500">💬</span>
+            <a href="https://wa.me/9205333457" target="_blank" class="hover:underline">9205333457 (WhatsApp)</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Opening Hours & Map -->
+      <div>
+        <h3 class="text-white text-lg font-semibold mb-4">Opening Hours</h3>
+        <p class="text-sm"><span class="font-medium">Weekdays:</span> 9am - 6pm</p>
+        <p class="text-sm mb-4"><span class="font-medium">Sunday:</span> Closed</p>
+
+        <!-- Embedded Map -->
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3500.516617011424!2d77.17345041508483!3d28.643430982414557!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d030f95eab9d7%3A0x83a8f6f0a5f0ddeb!2sBharti%20Eye%20Foundation!5e0!3m2!1sen!2sin!4v1632151234567!5m2!1sen!2sin" 
+          width="100%" 
+          height="180" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="mt-10 border-t border-gray-700 pt-4 text-center text-sm text-gray-500">
+      © 2025 Bharti Eye Foundation. All Rights Reserved.
+    </div>
+  </footer>
+
+
+
+
+</body>
+</html>
